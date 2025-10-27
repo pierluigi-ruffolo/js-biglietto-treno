@@ -27,3 +27,5 @@ if (isNaN(eta) || isNaN(kmPercorsi)) {
 }
 
 /* output */
+
+console.log(`Il prezzo del tuo biglietto è di ${risultato.toFixed(2)} $`);
